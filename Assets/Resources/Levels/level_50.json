@@ -1,0 +1,11 @@
+{
+  "levelNumber": $i,
+  "width": 8,
+  "height": 8,
+  "objectiveType": 0,
+  "targetScore": $((500 + i * 180)),
+  "targetMoves": $((20 + i / 3)),
+  "starThresholds": [$((300 + i * 90)), $((800 + i * 150)), $((1500 + i * 250))],
+  "availablePieceTypes": ["Red","Blue","Green","Yellow","Purple","Orange"],
+  "obstacles": []
+}
